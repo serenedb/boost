@@ -1,5 +1,7 @@
 # Boost C++ Libraries
 
+THIS IS HEADER ONLY BOOST USED BY SERENEDB
+
 The Boost project provides free peer-reviewed portable C++ source libraries.
 
 We emphasize libraries that work well with the C++ Standard Library. Boost
