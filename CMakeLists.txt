@@ -4,9 +4,6 @@ set(boost_version "1.90.0")
 set(BOOST_VERSION ${boost_version} PARENT_SCOPE)
 set(boost_src "${CMAKE_CURRENT_SOURCE_DIR}")
 
-add_c_flags_if_supported(CMAKE_C_FLAGS -Wno-suggest-override)
-add_cxx_flags_if_supported(CMAKE_CXX_FLAGS -Wno-suggest-override)
-
 add_library(boost_boost INTERFACE)
 target_include_directories(boost_boost SYSTEM INTERFACE "${boost_src}")
 target_compile_definitions(boost_boost INTERFACE
