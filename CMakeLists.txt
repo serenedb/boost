@@ -1,6 +1,6 @@
 project(boost)
 
-set(boost_version "1.92.0")
+set(boost_version "1.93.0")
 set(BOOST_VERSION ${boost_version} PARENT_SCOPE)
 set(boost_src "${CMAKE_CURRENT_SOURCE_DIR}")
 
